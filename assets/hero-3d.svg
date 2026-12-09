@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 260" width="850" height="260" role="img" aria-label="Hi, I'm Shiv (404-Shiv) — AI Systems, Hybrid RAG, FinTech Engineer">
+  <defs>
+    <!-- Background & Surface Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <radialGradient id="nebula-left" cx="22%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#4f46e5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebula-right" cx="80%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="horizon-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#6366f1" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#a855f7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="floor-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <!-- 3D Cube Face Gradients (Indigo/Cyan) -->
+    <linearGradient id="cube-top-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="cube-left-1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="cube-right-1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <!-- 3D Cube Face Gradients (Violet/Indigo) -->
+    <linearGradient id="cube-top-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="cube-left-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="cube-right-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <!-- 3D Hexagon Prism Gradients -->
+    <linearGradient id="hex-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+
+    <!-- Frame Border Gradient -->
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <!-- Soft Glow Filter -->
+    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="canvas-clip">
+      <rect x="1" y="1" width="848" height="258" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title-main {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 31px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      fill: url(#title-grad);
+    }
+    .title-shadow {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 31px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      fill: #312e81;
+      opacity: 0.75;
+    }
+    .subtitle {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      fill: #94a3b8;
+    }
+    .badge-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      fill: #7dd3fc;
+    }
+    .float-slow {
+      animation: floatY 5.2s ease-in-out infinite;
+    }
+    .float-med {
+      animation: floatY 4.1s ease-in-out infinite;
+      animation-delay: -1.6s;
+    }
+    .float-fast {
+      animation: floatY 3.6s ease-in-out infinite;
+      animation-delay: -2.7s;
+    }
+    .pulse-glow {
+      animation: pulseOp 3.4s ease-in-out infinite;
+    }
+    .grid-pulse {
+      animation: gridShimmer 6s ease-in-out infinite;
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes pulseOp {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes gridShimmer {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 0.85; }
+    }
+  </style>
+
+  <!-- Base Canvas -->
+  <rect x="0" y="0" width="850" height="260" rx="14" fill="url(#bg-grad)"/>
+
+  <g clip-path="url(#canvas-clip)">
+    <!-- Ambient Nebulae -->
+    <rect x="0" y="0" width="850" height="260" fill="url(#nebula-left)"/>
+    <rect x="0" y="0" width="850" height="260" fill="url(#nebula-right)"/>
+
+    <!-- Perspective 3D Grid Floor (y = 172 horizon to y = 260) -->
+    <g class="grid-pulse" stroke="url(#floor-fade)" stroke-width="1">
+      <!-- Horizontal receding lines -->
+      <line x1="0" y1="176" x2="850" y2="176" stroke-opacity="0.55"/>
+      <line x1="0" y1="184" x2="850" y2="184" stroke-opacity="0.48"/>
+      <line x1="0" y1="195" x2="850" y2="195" stroke-opacity="0.42"/>
+      <line x1="0" y1="210" x2="850" y2="210" stroke-opacity="0.35"/>
+      <line x1="0" y1="229" x2="850" y2="229" stroke-opacity="0.28"/>
+      <line x1="0" y1="252" x2="850" y2="252" stroke-opacity="0.22"/>
+
+      <!-- Perspective rays converging toward (425, 110) -->
+      <line x1="425" y1="172" x2="425" y2="260"/>
+      <line x1="395" y1="172" x2="325" y2="260"/>
+      <line x1="365" y1="172" x2="215" y2="260"/>
+      <line x1="335" y1="172" x2="95"  y2="260"/>
+      <line x1="305" y1="172" x2="-35" y2="260"/>
+      <line x1="275" y1="172" x2="-170" y2="260"/>
+      <line x1="455" y1="172" x2="525" y2="260"/>
+      <line x1="485" y1="172" x2="635" y2="260"/>
+      <line x1="515" y1="172" x2="755" y2="260"/>
+      <line x1="545" y1="172" x2="885" y2="260"/>
+      <line x1="575" y1="172" x2="1020" y2="260"/>
+    </g>
+
+    <!-- Horizon Neon Line -->
+    <rect x="40" y="171" width="770" height="2" fill="url(#horizon-glow)" filter="url(#glow-soft)"/>
+
+    <!-- Subtle Star / Node Particles -->
+    <g fill="#7dd3fc">
+      <circle cx="90" cy="44" r="1.4" class="pulse-glow"/>
+      <circle cx="240" cy="28" r="1.2" opacity="0.5"/>
+      <circle cx="485" cy="34" r="1.5" class="pulse-glow"/>
+      <circle cx="560" cy="68" r="1.1" opacity="0.45"/>
+      <circle cx="790" cy="36" r="1.4" class="pulse-glow"/>
+      <circle cx="815" cy="148" r="1.2" opacity="0.5"/>
+      <circle cx="46" cy="150" r="1.2" opacity="0.55"/>
+    </g>
+
+    <!-- Left Accent: Floating 3D Isometric Mini Cube -->
+    <g transform="translate(56, 44)">
+      <g class="float-fast">
+        <polygon points="0,-14 14,-6 0,2 -14,-6" fill="url(#cube-top-1)"/>
+        <polygon points="-14,-6 0,2 0,18 -14,10" fill="url(#cube-left-1)"/>
+        <polygon points="14,-6 0,2 0,18 14,10" fill="url(#cube-right-1)"/>
+        <polyline points="-14,-6 0,-14 14,-6 0,2 -14,-6" fill="none" stroke="#bae6fd" stroke-width="0.9" stroke-opacity="0.8"/>
+      </g>
+    </g>
+
+    <!-- Main Typography Block (Left-Center) -->
+    <g transform="translate(46, 72)">
+      <!-- Status Pill -->
+      <rect x="0" y="0" width="218" height="24" rx="12" fill="#1e1b4b" fill-opacity="0.75" stroke="#6366f1" stroke-opacity="0.65" stroke-width="1"/>
+      <circle cx="15" cy="12" r="3.5" fill="#38bdf8" class="pulse-glow"/>
+      <text x="27" y="15.5" class="badge-text">SYSTEMS • RAG • FINTECH</text>
+
+      <!-- 3D Extruded Title Shadow + Main Title -->
+      <text x="2" y="64" class="title-shadow">Hi, I'm Shiv (404-Shiv)</text>
+      <text x="0" y="62" class="title-main">Hi, I'm Shiv (404-Shiv)</text>
+
+      <!-- Subtitle -->
+      <text x="1" y="92" class="subtitle">AI Systems • Hybrid RAG • FinTech Engineer</text>
+
+      <!-- Subtle Accent Underline -->
+      <rect x="1" y="106" width="120" height="3" rx="1.5" fill="url(#horizon-glow)"/>
+    </g>
+
+    <!-- Right-Side 3D Isometric Cluster -->
+    <!-- Ground Shadow Reflections -->
+    <ellipse cx="676" cy="196" rx="54" ry="12" fill="#38bdf8" fill-opacity="0.16" filter="url(#glow-soft)"/>
+    <ellipse cx="764" cy="182" rx="34" ry="8" fill="#a855f7" fill-opacity="0.18" filter="url(#glow-soft)"/>
+    <ellipse cx="592" cy="184" rx="28" ry="7" fill="#6366f1" fill-opacity="0.16" filter="url(#glow-soft)"/>
+
+    <!-- Back-Left 3D Isometric Hexagon Prism -->
+    <g transform="translate(592, 118)">
+      <g class="float-med">
+        <!-- Extruded side depth -->
+        <polygon points="-24,-10 -24,6 -12,20 12,20 24,6 24,-10" fill="#1e1b4b" stroke="#6366f1" stroke-width="0.9" stroke-opacity="0.6"/>
+        <polygon points="-24,-10 0,-22 24,-10 24,6 0,18 -24,6" fill="url(#cube-left-2)" fill-opacity="0.88"/>
+        <polygon points="0,-22 24,-10 12,8 -12,8" fill="url(#hex-top)" fill-opacity="0.35"/>
+        <!-- Crisp isometric hexagon face -->
+        <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="#0f172a" fill-opacity="0.75" stroke="#818cf8" stroke-width="1.3"/>
+        <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" fill="url(#hex-top)" fill-opacity="0.55" stroke="#bae6fd" stroke-width="0.8"/>
+      </g>
+    </g>
+
+    <!-- Back-Right 3D Isometric Cube (Violet/Indigo) -->
+    <g transform="translate(764, 98)">
+      <g class="float-fast">
+        <polygon points="0,-26 24,-12 0,2 -24,-12" fill="url(#cube-top-2)"/>
+        <polygon points="-24,-12 0,2 0,30 -24,16" fill="url(#cube-left-2)"/>
+        <polygon points="24,-12 0,2 0,30 24,16" fill="url(#cube-right-2)"/>
+        <!-- Glowing Edges -->
+        <polyline points="-24,-12 0,-26 24,-12 0,2 -24,-12" fill="none" stroke="#e9d5ff" stroke-width="1" stroke-opacity="0.85"/>
+        <line x1="0" y1="2" x2="0" y2="30" stroke="#c4b5fd" stroke-width="1" stroke-opacity="0.65"/>
+      </g>
+    </g>
+
+    <!-- Foreground Hero 3D Isometric Cube (Cyan/Indigo) -->
+    <g transform="translate(676, 122)">
+      <g class="float-slow">
+        <!-- Outer Glow Wireframe Halo -->
+        <polygon points="0,-42 38,-20 0,2 -38,-20" fill="none" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.45" filter="url(#glow-soft)"/>
+        <!-- Top Face -->
+        <polygon points="0,-34 31,-16 0,2 -31,-16" fill="url(#cube-top-1)"/>
+        <!-- Left Face -->
+        <polygon points="-31,-16 0,2 0,38 -31,20" fill="url(#cube-left-1)"/>
+        <!-- Right Face -->
+        <polygon points="31,-16 0,2 0,38 31,20" fill="url(#cube-right-1)"/>
+        <!-- Inner Tech Circuit Lines on Faces -->
+        <polyline points="-18,-3 -18,13 -8,19" fill="none" stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.75"/>
+        <circle cx="-8" cy="19" r="2" fill="#38bdf8"/>
+        <polyline points="18,-2 18,14 9,19" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.75"/>
+        <circle cx="9" cy="19" r="2" fill="#a5f3fc"/>
+        <!-- Crisp Edge Highlights -->
+        <polyline points="-31,-16 0,-34 31,-16 0,2 -31,-16" fill="none" stroke="#e0f2fe" stroke-width="1.2" stroke-opacity="0.9"/>
+        <line x1="0" y1="2" x2="0" y2="38" stroke="#7dd3fc" stroke-width="1.2" stroke-opacity="0.8"/>
+      </g>
+    </g>
+
+    <!-- Floating Orbiting Mini-Nodes -->
+    <g class="float-med" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1">
+      <line x1="620" y1="106" x2="645" y2="112" stroke-dasharray="3 3"/>
+      <line x1="708" y1="112" x2="738" y2="102" stroke-dasharray="3 3"/>
+    </g>
+  </g>
+
+  <!-- Outer Frame Border -->
+  <rect x="1" y="1" width="848" height="258" rx="14" fill="none" stroke="url(#border-grad)" stroke-width="1.5"/>
+</svg>

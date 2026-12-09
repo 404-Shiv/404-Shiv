@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240" role="img" aria-label="Flagship Projects 3D Showcase: GARDM, Clarionex, E_O_E, Artha">
+  <defs>
+    <!-- Canvas & Card Gradients -->
+    <linearGradient id="p-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <radialGradient id="p-glow-center" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="card-face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161f33"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="p-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <!-- Per-Card Accent Gradients -->
+    <linearGradient id="acc-gardm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="acc-clarionex" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="acc-eoe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="acc-artha" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <filter id="card-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="6" flood-color="#020617" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <style>
+    .hdr-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      fill: #94a3b8;
+    }
+    .hdr-accent {
+      fill: #38bdf8;
+    }
+    .repo-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16.5px;
+      font-weight: 800;
+      fill: #f8fafc;
+      letter-spacing: -0.2px;
+    }
+    .repo-desc {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      fill: #94a3b8;
+    }
+    .lang-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      font-weight: 700;
+      fill: #e2e8f0;
+    }
+    .tag-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 600;
+      fill: #7dd3fc;
+      letter-spacing: 0.4px;
+    }
+    .card-1 { animation: cardFloat 4.8s ease-in-out infinite; }
+    .card-2 { animation: cardFloat 4.8s ease-in-out infinite; animation-delay: -1.2s; }
+    .card-3 { animation: cardFloat 4.8s ease-in-out infinite; animation-delay: -2.4s; }
+    .card-4 { animation: cardFloat 4.8s ease-in-out infinite; animation-delay: -3.6s; }
+    .dot-pulse { animation: dotGlow 2.6s ease-in-out infinite; }
+
+    @keyframes cardFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes dotGlow {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Base Background -->
+  <rect x="0" y="0" width="850" height="240" rx="14" fill="url(#p-bg)"/>
+  <rect x="0" y="0" width="850" height="240" rx="14" fill="url(#p-glow-center)"/>
+
+  <!-- Subtle Depth Floor Plane -->
+  <polygon points="40,222 810,222 835,238 15,238" fill="#1e293b" fill-opacity="0.22"/>
+  <line x1="29" y1="222" x2="821" y2="222" stroke="#334155" stroke-width="1" stroke-opacity="0.45"/>
+
+  <!-- Section Header -->
+  <g transform="translate(29, 30)">
+    <rect x="0" y="-10" width="4" height="14" rx="2" class="hdr-accent"/>
+    <text x="12" y="1" class="hdr-tag">FLAGSHIP 3D SHOWCASE // <tspan class="hdr-accent">404-SHIV</tspan></text>
+    <text x="792" y="1" text-anchor="end" class="hdr-tag" fill-opacity="0.65">AI • RAG • FINTECH</text>
+  </g>
+
+  <!-- ==================== CARD 1: GARDM ==================== -->
+  <g transform="translate(29, 54)">
+    <g class="card-1" filter="url(#card-shadow)">
+      <!-- 3D Extruded Depth Planes (Right + Bottom Bevel) -->
+      <polygon points="186,8 195,16 195,158 186,150" fill="#1e1b4b"/>
+      <polygon points="8,150 186,150 195,158 17,158" fill="#312e81"/>
+
+      <!-- Main Card Face -->
+      <rect x="0" y="0" width="186" height="150" rx="10" fill="url(#card-face)" stroke="#4f46e5" stroke-width="1.1" stroke-opacity="0.7"/>
+      <rect x="0" y="0" width="186" height="4" rx="2" fill="url(#acc-gardm)"/>
+
+      <!-- Mini 3D Isometric Cube Icon -->
+      <g transform="translate(26, 30)">
+        <polygon points="0,-11 10,-5 0,1 -10,-5" fill="#7dd3fc"/>
+        <polygon points="-10,-5 0,1 0,13 -10,7" fill="#4f46e5"/>
+        <polygon points="10,-5 0,1 0,13 10,7" fill="#0284c7"/>
+      </g>
+
+      <!-- Language Pill -->
+      <rect x="122" y="19" width="50" height="18" rx="9" fill="#1e1b4b" stroke="#6366f1" stroke-width="0.9"/>
+      <circle cx="132" cy="28" r="3" fill="#38bdf8" class="dot-pulse"/>
+      <text x="139" y="31.5" class="lang-text">Py</text>
+
+      <!-- Title & Description -->
+      <text x="14" y="64" class="repo-title">GARDM</text>
+      <text x="14" y="84" class="repo-desc">Local Document Intelligence</text>
+      <text x="14" y="100" class="repo-desc">&amp; Hybrid RAG Pipeline</text>
+
+      <!-- Bottom Tag -->
+      <line x1="14" y1="118" x2="172" y2="118" stroke="#334155" stroke-width="0.8"/>
+      <text x="14" y="135" class="tag-text">BGE + BM25 + OLLAMA</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 2: Clarionex ==================== -->
+  <g transform="translate(231, 54)">
+    <g class="card-2" filter="url(#card-shadow)">
+      <!-- 3D Extruded Depth Planes -->
+      <polygon points="186,8 195,16 195,158 186,150" fill="#064e3b"/>
+      <polygon points="8,150 186,150 195,158 17,158" fill="#0f766e"/>
+
+      <!-- Main Card Face -->
+      <rect x="0" y="0" width="186" height="150" rx="10" fill="url(#card-face)" stroke="#06b6d4" stroke-width="1.1" stroke-opacity="0.7"/>
+      <rect x="0" y="0" width="186" height="4" rx="2" fill="url(#acc-clarionex)"/>
+
+      <!-- Mini 3D Isometric Cube Icon -->
+      <g transform="translate(26, 30)">
+        <polygon points="0,-11 10,-5 0,1 -10,-5" fill="#6ee7b7"/>
+        <polygon points="-10,-5 0,1 0,13 -10,7" fill="#0d9488"/>
+        <polygon points="10,-5 0,1 0,13 10,7" fill="#0891b2"/>
+      </g>
+
+      <!-- Language Pill -->
+      <rect x="122" y="19" width="50" height="18" rx="9" fill="#042f2e" stroke="#10b981" stroke-width="0.9"/>
+      <circle cx="132" cy="28" r="3" fill="#34d399" class="dot-pulse"/>
+      <text x="139" y="31.5" class="lang-text">JS</text>
+
+      <!-- Title & Description -->
+      <text x="14" y="64" class="repo-title">Clarionex</text>
+      <text x="14" y="84" class="repo-desc">Auto-Clean Data Infra &amp;</text>
+      <text x="14" y="100" class="repo-desc">Dynamic Viz Dashboards</text>
+
+      <!-- Bottom Tag -->
+      <line x1="14" y1="118" x2="172" y2="118" stroke="#334155" stroke-width="0.8"/>
+      <text x="14" y="135" class="tag-text" fill="#6ee7b7">DATA INFRA • CHARTS</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 3: E_O_E ==================== -->
+  <g transform="translate(433, 54)">
+    <g class="card-3" filter="url(#card-shadow)">
+      <!-- 3D Extruded Depth Planes -->
+      <polygon points="186,8 195,16 195,158 186,150" fill="#3b0764"/>
+      <polygon points="8,150 186,150 195,158 17,158" fill="#581c87"/>
+
+      <!-- Main Card Face -->
+      <rect x="0" y="0" width="186" height="150" rx="10" fill="url(#card-face)" stroke="#8b5cf6" stroke-width="1.1" stroke-opacity="0.7"/>
+      <rect x="0" y="0" width="186" height="4" rx="2" fill="url(#acc-eoe)"/>
+
+      <!-- Mini 3D Isometric Cube Icon -->
+      <g transform="translate(26, 30)">
+        <polygon points="0,-11 10,-5 0,1 -10,-5" fill="#f0abfc"/>
+        <polygon points="-10,-5 0,1 0,13 -10,7" fill="#7c3aed"/>
+        <polygon points="10,-5 0,1 0,13 10,7" fill="#be185d"/>
+      </g>
+
+      <!-- Language Pill -->
+      <rect x="122" y="19" width="50" height="18" rx="9" fill="#2e1065" stroke="#a855f7" stroke-width="0.9"/>
+      <circle cx="132" cy="28" r="3" fill="#e879f9" class="dot-pulse"/>
+      <text x="139" y="31.5" class="lang-text">Py</text>
+
+      <!-- Title & Description -->
+      <text x="14" y="64" class="repo-title">E_O_E</text>
+      <text x="14" y="84" class="repo-desc">Eye on Economy — Stock,</text>
+      <text x="14" y="100" class="repo-desc">MF &amp; Fake News AI</text>
+
+      <!-- Bottom Tag -->
+      <line x1="14" y1="118" x2="172" y2="118" stroke="#334155" stroke-width="0.8"/>
+      <text x="14" y="135" class="tag-text" fill="#e879f9">FINTECH • ML SIGNALS</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 4: Artha ==================== -->
+  <g transform="translate(635, 54)">
+    <g class="card-4" filter="url(#card-shadow)">
+      <!-- 3D Extruded Depth Planes -->
+      <polygon points="186,8 195,16 195,158 186,150" fill="#451a03"/>
+      <polygon points="8,150 186,150 195,158 17,158" fill="#78350f"/>
+
+      <!-- Main Card Face -->
+      <rect x="0" y="0" width="186" height="150" rx="10" fill="url(#card-face)" stroke="#f59e0b" stroke-width="1.1" stroke-opacity="0.7"/>
+      <rect x="0" y="0" width="186" height="4" rx="2" fill="url(#acc-artha)"/>
+
+      <!-- Mini 3D Isometric Cube Icon -->
+      <g transform="translate(26, 30)">
+        <polygon points="0,-11 10,-5 0,1 -10,-5" fill="#fde68a"/>
+        <polygon points="-10,-5 0,1 0,13 -10,7" fill="#d97706"/>
+        <polygon points="10,-5 0,1 0,13 10,7" fill="#0284c7"/>
+      </g>
+
+      <!-- Language Pill -->
+      <rect x="122" y="19" width="50" height="18" rx="9" fill="#271706" stroke="#f59e0b" stroke-width="0.9"/>
+      <circle cx="132" cy="28" r="3" fill="#fbbf24" class="dot-pulse"/>
+      <text x="139" y="31.5" class="lang-text">JS</text>
+
+      <!-- Title & Description -->
+      <text x="14" y="64" class="repo-title">Artha</text>
+      <text x="14" y="84" class="repo-desc">LLM Personal Finance &amp;</text>
+      <text x="14" y="100" class="repo-desc">Investment Advisor</text>
+
+      <!-- Bottom Tag -->
+      <line x1="14" y1="118" x2="172" y2="118" stroke="#334155" stroke-width="0.8"/>
+      <text x="14" y="135" class="tag-text" fill="#fcd34d">ADVISOR • LLM INSIGHTS</text>
+    </g>
+  </g>
+
+  <!-- Outer Frame Border -->
+  <rect x="1" y="1" width="848" height="238" rx="14" fill="none" stroke="url(#p-border)" stroke-width="1.5"/>
+</svg>
