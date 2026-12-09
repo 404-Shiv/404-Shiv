@@ -1,30 +1,7 @@
 <div align="center">
 
 <!-- 3D Animated Hero Banner -->
-<img src="./assets/hero-3d.svg" alt="Hi, I'm Shiv (404-Shiv) — AI Systems, Hybrid RAG & FinTech Engineer" width="100%" />
-
-<br />
-
-<!-- Social & Contact Pills (Update LinkedIn, Email & Portfolio links below) -->
-<p align="center">
-  <a href="https://github.com/404-Shiv">
-    <img src="https://img.shields.io/badge/GitHub-404--Shiv-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-Add_Your_Handle-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn (Update URL)" />
-  </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Add_Your_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email (Update Address)" />
-  </a>
-  <a href="https://YOUR-PORTFOLIO-URL.example.com">
-    <img src="https://img.shields.io/badge/Portfolio-Add_Your_Site-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio (Update URL)" />
-  </a>
-</p>
-
-<!-- Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=404-Shiv&label=Profile%20Views&color=58a6ff&style=for-the-badge" alt="Profile Views" />
-</p>
+<img src="./assets/hero-3d.svg" alt="SHIV // 404-SHIV — AI Systems, Hybrid RAG & FinTech Architecture" width="100%" />
 
 </div>
 
@@ -32,12 +9,22 @@
 
 ## 👋 About Me
 
-I'm **Shiv (`@404-Shiv`)**, an **AI Systems & Full-Stack Engineer** building **local-first Hybrid RAG pipelines**, **automated data platforms**, and **LLM-powered FinTech applications**.
+I'm **Shiv** ([`@404-Shiv`](https://github.com/404-Shiv)), an **AI Systems & Full-Stack Engineer** building **local-first Hybrid RAG pipelines**, **automated data platforms**, and **LLM-powered FinTech applications**.
 
-- 🔭 Currently building **[GARDM](https://github.com/404-Shiv/GARDM)** — Local Document Intelligence, Hybrid RAG (BGE + BM25 + RRF), and Live Pipeline Transparency
+- 🔭 Currently building **[GARDM](https://github.com/404-Shiv/GARDM)** — Local Document Intelligence, Hybrid RAG (`BGE + BM25 + RRF`), and Live Pipeline Transparency
 - 📊 Creator of **[Clarionex](https://github.com/404-Shiv/Clarionex)** — automated dataset cleaning, structure detection, and dynamic visualization dashboards
 - 💹 Exploring applied AI in **FinTech** across **[E_O_E](https://github.com/404-Shiv/E_O_E)**, **[Artha](https://github.com/404-Shiv/Artha)**, **[FINYTH](https://github.com/404-Shiv/FINYTH)**, and **[RupeeRadar](https://github.com/404-Shiv/RupeeRadar)**
-- ⚡ Core Stack: **Python • FastAPI • TypeScript • React • Vite • PostgreSQL • SQLite • Docker**
+- ⚡ Core Stack: `Python` · `FastAPI` · `TypeScript` · `React` · `Vite` · `PostgreSQL` · `SQLite` · `Docker`
+
+---
+
+## ⚙️ 3D Engineering & Design Process
+
+<div align="center">
+
+<img src="./assets/design-process-3d.svg" alt="3D Isometric System and Design Process: Architect, Index & Retrieve, Reason & Ground, Ship & Observe" width="100%" />
+
+</div>
 
 ---
 
@@ -68,28 +55,6 @@ I'm **Shiv (`@404-Shiv`)**, an **AI Systems & Full-Stack Engineer** building **l
 | **[Artha](https://github.com/404-Shiv/Artha)** | FinTech AI | `JavaScript` `LLMs` | AI financial advisor that analyzes user finances and explains personalized investment insights in simple, beginner-friendly language. |
 | **[FINYTH](https://github.com/404-Shiv/FINYTH)** | FinTech AI | `TypeScript` | AI financial assistant for expense tracking and personalized bond & loan recommendations tailored to user financial profiles. |
 | **[RupeeRadar](https://github.com/404-Shiv/RupeeRadar)** | Personal Finance | `JavaScript` `React` `Supabase` | Privacy-first personal finance & net worth tracker for Indian investors (paired with **[RR---BACKEND](https://github.com/404-Shiv/RR---BACKEND)** in `PLpgSQL`). |
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" height="42" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" alt="React" title="React" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite" title="Vite" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" title="SQLite" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" title="VS Code" />
-</p>
-
-</div>
 
 ---
 
