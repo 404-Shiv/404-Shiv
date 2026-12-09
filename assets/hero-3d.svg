@@ -1,266 +1,178 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 260" width="850" height="260" role="img" aria-label="SHIV // 404-SHIV — AI Systems, Hybrid RAG, FinTech Architecture">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240" role="img" aria-label="404-SHIV — AI Systems, Hybrid RAG, FinTech">
   <defs>
-    <!-- Canvas & Atmospheric Gradients -->
-    <linearGradient id="h-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070a12"/>
-      <stop offset="50%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
+    <pattern id="cad-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18181b" stroke-width="1"/>
+      <circle cx="0" cy="0" r="0.9" fill="#27272a"/>
+    </pattern>
 
-    <radialGradient id="h-aura-crystal" cx="76%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
-      <stop offset="45%" stop-color="#6366f1" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="tess-glow" cx="78%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="h-aura-text" cx="22%" cy="48%" r="42%">
-      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Crystal Facet Gradients -->
-    <linearGradient id="cry-top-l" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a5f3fc"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-    <linearGradient id="cry-top-r" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#4f46e5"/>
-    </linearGradient>
-    <linearGradient id="cry-mid-l" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#1e1b4b"/>
-    </linearGradient>
-    <linearGradient id="cry-mid-c" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.85"/>
-    </linearGradient>
-    <linearGradient id="cry-mid-r" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#7c3aed"/>
-      <stop offset="100%" stop-color="#1e1b4b"/>
-    </linearGradient>
-    <linearGradient id="cry-bot-l" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#312e81"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-    <linearGradient id="cry-bot-r" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e1b4b"/>
-      <stop offset="100%" stop-color="#090d16"/>
-    </linearGradient>
-
-    <linearGradient id="h-title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="60%" stop-color="#e0e7ff"/>
-      <stop offset="100%" stop-color="#7dd3fc"/>
-    </linearGradient>
-
-    <linearGradient id="h-line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="h-terrain-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.25"/>
-    </linearGradient>
-
-    <linearGradient id="h-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.5"/>
-    </linearGradient>
-
-    <filter id="h-glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <clipPath id="h-clip">
-      <rect x="1" y="1" width="848" height="258" rx="14"/>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="849" height="239" rx="10"/>
     </clipPath>
   </defs>
 
   <style>
-    .h-kicker {
+    .mono-label {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2.2px;
-      fill: #38bdf8;
-    }
-    .h-title-depth {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 38px;
-      font-weight: 900;
-      letter-spacing: 1px;
-      fill: #1e1b4b;
-    }
-    .h-title {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 38px;
-      font-weight: 900;
-      letter-spacing: 1px;
-      fill: url(#h-title-grad);
-    }
-    .h-sub {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 13.5px;
+      font-size: 10.5px;
       font-weight: 600;
-      letter-spacing: 0.4px;
-      fill: #94a3b8;
+      letter-spacing: 2px;
+      fill: #a1a1aa;
     }
-    .crystal-float {
-      animation: cryFloat 4.8s ease-in-out infinite;
+    .hero-name {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      fill: #f4f4f5;
     }
-    .shard-1 {
-      animation: shardFloat 3.6s ease-in-out infinite;
-      animation-delay: -0.8s;
+    .hero-sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 1.6px;
+      fill: #a1a1aa;
     }
-    .shard-2 {
-      animation: shardFloat 4.2s ease-in-out infinite;
-      animation-delay: -2.1s;
+    .cad-meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 1.4px;
+      fill: #52525b;
     }
-    .core-pulse {
-      animation: coreGlow 3s ease-in-out infinite;
+    .outer-cube {
+      animation: breatheOuter 6s ease-in-out infinite;
     }
-    .terrain-shimmer {
-      animation: terrainOp 5.5s ease-in-out infinite;
+    .inner-cube {
+      animation: breatheInner 6s ease-in-out infinite;
     }
-    @keyframes cryFloat {
+    .dot-accent {
+      animation: pulseAccent 3.2s ease-in-out infinite;
+    }
+    @keyframes breatheOuter {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-9px); }
+      50% { transform: translateY(-4px); }
     }
-    @keyframes shardFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
+    @keyframes breatheInner {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(3px) scale(0.96); }
     }
-    @keyframes coreGlow {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 0.95; }
-    }
-    @keyframes terrainOp {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 0.95; }
+    @keyframes pulseAccent {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
     }
   </style>
 
-  <!-- Base Canvas -->
-  <rect x="0" y="0" width="850" height="260" rx="14" fill="url(#h-bg)"/>
+  <!-- Matte Obsidian Canvas -->
+  <rect x="0" y="0" width="850" height="240" rx="10" fill="#0a0a0c"/>
 
-  <g clip-path="url(#h-clip)">
-    <!-- Atmospheric Auras -->
-    <rect x="0" y="0" width="850" height="260" fill="url(#h-aura-text)"/>
-    <rect x="0" y="0" width="850" height="260" fill="url(#h-aura-crystal)"/>
+  <g clip-path="url(#hero-clip)">
+    <!-- 1px Architectural Coordinate Grid -->
+    <rect x="0" y="0" width="850" height="240" fill="url(#cad-grid)"/>
+    <rect x="0" y="0" width="850" height="240" fill="url(#tess-glow)"/>
 
-    <!-- 3D Isometric Wireframe Terrain Mesh (Lower & Right Field) -->
-    <g class="terrain-shimmer" fill="none" stroke="url(#h-terrain-grad)" stroke-width="0.9">
-      <!-- Ridge Lines (Left-to-Right Undulating Isometric Contour) -->
-      <polyline points="-20,235 60,210 140,224 220,196 300,214 380,185 460,206 540,174 620,194 700,162 780,184 870,156"/>
-      <polyline points="-20,252 60,228 140,242 220,214 300,232 380,204 460,224 540,192 620,212 700,180 780,202 870,174" stroke-opacity="0.75"/>
-      <polyline points="-20,270 60,246 140,260 220,232 300,250 380,222 460,242 540,210 620,230 700,198 780,220 870,192" stroke-opacity="0.5"/>
-      <polyline points="220,250 300,268 380,240 460,260 540,228 620,248 700,216 780,238 870,210" stroke-opacity="0.35"/>
-
-      <!-- Cross-Mesh Isometric Ribs -->
-      <line x1="60" y1="210" x2="60" y2="265" stroke-opacity="0.3"/>
-      <line x1="140" y1="224" x2="140" y2="265" stroke-opacity="0.3"/>
-      <line x1="220" y1="196" x2="220" y2="265" stroke-opacity="0.4"/>
-      <line x1="300" y1="214" x2="300" y2="265" stroke-opacity="0.4"/>
-      <line x1="380" y1="185" x2="380" y2="265" stroke-opacity="0.5"/>
-      <line x1="460" y1="206" x2="460" y2="265" stroke-opacity="0.55"/>
-      <line x1="540" y1="174" x2="540" y2="265" stroke-opacity="0.6"/>
-      <line x1="620" y1="194" x2="620" y2="265" stroke-opacity="0.65"/>
-      <line x1="700" y1="162" x2="700" y2="265" stroke-opacity="0.7"/>
-      <line x1="780" y1="184" x2="780" y2="265" stroke-opacity="0.6"/>
-
-      <!-- Diagonal Isometric Facet Connectors -->
-      <line x1="380" y1="185" x2="460" y2="224" stroke-opacity="0.35"/>
-      <line x1="460" y1="206" x2="540" y2="192" stroke-opacity="0.4"/>
-      <line x1="540" y1="174" x2="620" y2="212" stroke-opacity="0.45"/>
-      <line x1="620" y1="194" x2="700" y2="180" stroke-opacity="0.5"/>
-      <line x1="700" y1="162" x2="780" y2="202" stroke-opacity="0.45"/>
+    <!-- CAD Corner Registration Marks -->
+    <g stroke="#27272a" stroke-width="1" fill="none">
+      <polyline points="20,30 20,20 30,20"/>
+      <polyline points="830,30 830,20 820,20"/>
+      <polyline points="20,210 20,220 30,220"/>
+      <polyline points="830,210 830,220 820,220"/>
     </g>
 
-    <!-- Glowing Terrain Vertices -->
-    <g fill="#38bdf8" class="core-pulse">
-      <circle cx="380" cy="185" r="2"/>
-      <circle cx="540" cy="174" r="2.2"/>
-      <circle cx="620" cy="194" r="2"/>
-      <circle cx="700" cy="162" r="2.5"/>
-      <circle cx="780" cy="184" r="2"/>
-    </g>
+    <!-- Left-Aligned Editorial Typography -->
+    <g transform="translate(52, 62)">
+      <!-- Minimal Status Line -->
+      <circle cx="4" cy="-3.5" r="2.8" fill="#38bdf8" class="dot-accent"/>
+      <text x="16" y="0" class="mono-label">LOCAL-FIRST ARCHITECTURE</text>
 
-    <!-- Main Typography (Clean, No Generic Badge/Logo) -->
-    <g transform="translate(52, 72)">
-      <text x="0" y="0" class="h-kicker">ARCHITECTING INTELLIGENT SYSTEMS</text>
-
-      <!-- 3D Extruded Depth + Primary Title -->
-      <text x="2.5" y="48.5" class="h-title-depth">SHIV // 404-SHIV</text>
-      <text x="0" y="46" class="h-title">SHIV // 404-SHIV</text>
+      <!-- Main Title -->
+      <text x="-2" y="58" class="hero-name">404-SHIV</text>
 
       <!-- Subtitle -->
-      <text x="1" y="76" class="h-sub">AI Systems • Hybrid RAG • FinTech Architecture</text>
+      <text x="1" y="88" class="hero-sub">AI SYSTEMS  ·  HYBRID RAG  ·  FINTECH</text>
 
-      <!-- Accent Horizon Bar -->
-      <rect x="1" y="92" width="240" height="2.5" rx="1.25" fill="url(#h-line-grad)"/>
+      <!-- Hairline Architectural Rule -->
+      <line x1="0" y1="112" x2="360" y2="112" stroke="#27272a" stroke-width="1"/>
+      <line x1="0" y1="112" x2="48" y2="112" stroke="#38bdf8" stroke-width="1.5"/>
+
+      <!-- Minimal CAD Coordinate Footer -->
+      <text x="0" y="130" class="cad-meta">BUILD // DETERMINISTIC PIPELINES &amp; DATA INFRASTRUCTURE</text>
     </g>
 
-    <!-- Crystal Ground Shadow on Terrain -->
-    <ellipse cx="672" cy="204" rx="58" ry="12" fill="#38bdf8" fill-opacity="0.18" filter="url(#h-glow)"/>
+    <!-- Right-Side 3D Isometric Hypercube / Tesseract Wireframe -->
+    <g transform="translate(672, 120)">
+      <!-- Floor Projection Shadow -->
+      <polygon points="0,78 58,48 0,18 -58,48" fill="#111114" fill-opacity="0.7" stroke="#27272a" stroke-width="0.8" stroke-dasharray="3 3"/>
 
-    <!-- Orbital Wireframe Rings Around Crystal -->
-    <g transform="translate(672, 118)" fill="none">
-      <ellipse cx="0" cy="0" rx="84" ry="26" transform="rotate(-18)" stroke="#6366f1" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="6 4"/>
-      <ellipse cx="0" cy="0" rx="72" ry="20" transform="rotate(14)" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.4"/>
-    </g>
+      <!-- Outer Isometric Cube (R = 64) -->
+      <!-- Vertices:
+           Top:    (0, -64)
+           UpperL: (-55, -32)  UpperR: (55, -32)
+           Center: (0, 0)
+           LowerL: (-55, 32)   LowerR: (55, 32)
+           Bottom: (0, 64)
+           Back:   (0, 0) behind center
+      -->
+      <g class="outer-cube">
+        <!-- Subtle Translucent Surface Faces -->
+        <polygon points="0,-64 55,-32 0,0 -55,-32" fill="#111114" fill-opacity="0.45"/>
+        <polygon points="-55,-32 0,0 0,64 -55,32" fill="#111114" fill-opacity="0.6"/>
+        <polygon points="55,-32 0,0 0,64 55,32" fill="#0a0a0c" fill-opacity="0.55"/>
 
-    <!-- Levitating 3D Faceted Crystal / Polyhedron -->
-    <g transform="translate(672, 114)">
-      <g class="crystal-float">
-        <!-- Back Glow Core -->
-        <polygon points="0,-64 46,-18 30,44 0,66 -30,44 -46,-18" fill="#38bdf8" fill-opacity="0.14" filter="url(#h-glow)"/>
-
-        <!-- Upper Crown Facets -->
-        <polygon points="0,-62 -42,-16 -14,-8" fill="url(#cry-top-l)"/>
-        <polygon points="0,-62 -14,-8 14,-8" fill="#e0f2fe" fill-opacity="0.92"/>
-        <polygon points="0,-62 14,-8 42,-16" fill="url(#cry-top-r)"/>
-
-        <!-- Middle Equatorial Facets -->
-        <polygon points="-42,-16 -14,-8 -24,26" fill="url(#cry-mid-l)"/>
-        <polygon points="-14,-8 14,-8 0,32 -24,26" fill="url(#cry-mid-c)"/>
-        <polygon points="14,-8 42,-16 24,26 0,32" fill="url(#cry-mid-r)"/>
-
-        <!-- Lower Taper Facets -->
-        <polygon points="-42,-16 -24,26 0,64" fill="url(#cry-bot-l)"/>
-        <polygon points="-24,26 0,32 0,64" fill="#312e81"/>
-        <polygon points="0,32 24,26 0,64" fill="#1e1b4b"/>
-        <polygon points="42,-16 24,26 0,64" fill="url(#cry-bot-r)"/>
-
-        <!-- Crisp Facet Wireframe Edges -->
-        <g fill="none" stroke="#bae6fd" stroke-width="1" stroke-opacity="0.82">
-          <polygon points="0,-62 42,-16 24,26 0,64 -24,26 -42,-16"/>
-          <polyline points="-42,-16 -14,-8 14,-8 42,-16"/>
-          <polyline points="0,-62 -14,-8 -24,26 0,64"/>
-          <polyline points="0,-62 14,-8 24,26 0,64"/>
-          <polyline points="-14,-8 0,32 14,-8"/>
-          <line x1="0" y1="32" x2="0" y2="64"/>
+        <!-- Back Hidden Edges (Dashed) -->
+        <g stroke="#27272a" stroke-width="0.9" stroke-dasharray="3 3" fill="none">
+          <line x1="0" y1="-64" x2="0" y2="0"/>
+          <line x1="-55" y1="32" x2="0" y2="0"/>
+          <line x1="55" y1="32" x2="0" y2="0"/>
         </g>
-      </g>
-    </g>
 
-    <!-- Orbiting Micro-Shards -->
-    <g transform="translate(578, 86)" class="shard-1">
-      <polygon points="0,-10 8,0 0,10 -8,0" fill="#38bdf8" fill-opacity="0.8" stroke="#e0f2fe" stroke-width="0.7"/>
-    </g>
-    <g transform="translate(766, 138)" class="shard-2">
-      <polygon points="0,-9 7,0 0,9 -7,0" fill="#a855f7" fill-opacity="0.8" stroke="#f5d0fe" stroke-width="0.7"/>
+        <!-- Front Visible Edges -->
+        <g stroke="#52525b" stroke-width="1.1" fill="none">
+          <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32"/>
+          <polyline points="-55,-32 0,0 55,-32"/>
+          <line x1="0" y1="0" x2="0" y2="64"/>
+        </g>
+
+        <!-- Tesseract 4D-to-3D Struts (Outer to Inner Vertices) -->
+        <g stroke="#27272a" stroke-width="0.9" fill="none">
+          <line x1="0" y1="-64" x2="0" y2="-32"/>
+          <line x1="55" y1="-32" x2="27.5" y2="-16"/>
+          <line x1="-55" y1="-32" x2="-27.5" y2="-16"/>
+          <line x1="55" y1="32" x2="27.5" y2="16"/>
+          <line x1="-55" y1="32" x2="-27.5" y2="16"/>
+          <line x1="0" y1="64" x2="0" y2="32"/>
+        </g>
+
+        <!-- Inner Isometric Cube (R = 32) -->
+        <g class="inner-cube">
+          <polygon points="0,-32 27.5,-16 0,0 -27.5,-16" fill="#111114" fill-opacity="0.85" stroke="#a1a1aa" stroke-width="1.1"/>
+          <polygon points="-27.5,-16 0,0 0,32 -27.5,16" fill="#0a0a0c" fill-opacity="0.9" stroke="#a1a1aa" stroke-width="1.1"/>
+          <polygon points="27.5,-16 0,0 0,32 27.5,16" fill="#111114" fill-opacity="0.9" stroke="#71717a" stroke-width="1.1"/>
+
+          <!-- Single Accent Core Vertex + Struts -->
+          <circle cx="0" cy="0" r="3" fill="#38bdf8" class="dot-accent"/>
+          <circle cx="0" cy="-32" r="2" fill="#f4f4f5"/>
+          <circle cx="27.5" cy="-16" r="1.8" fill="#a1a1aa"/>
+          <circle cx="-27.5" cy="-16" r="1.8" fill="#a1a1aa"/>
+          <circle cx="0" cy="32" r="1.8" fill="#a1a1aa"/>
+        </g>
+
+        <!-- Outer Vertex Nodes -->
+        <circle cx="0" cy="-64" r="2.2" fill="#38bdf8"/>
+        <circle cx="55" cy="-32" r="1.8" fill="#71717a"/>
+        <circle cx="-55" cy="-32" r="1.8" fill="#71717a"/>
+        <circle cx="55" cy="32" r="1.8" fill="#71717a"/>
+        <circle cx="-55" cy="32" r="1.8" fill="#71717a"/>
+        <circle cx="0" cy="64" r="2.2" fill="#38bdf8"/>
+      </g>
     </g>
   </g>
 
-  <!-- Outer Frame Border -->
-  <rect x="1" y="1" width="848" height="258" rx="14" fill="none" stroke="url(#h-border)" stroke-width="1.5"/>
+  <!-- 1px Hairline Border -->
+  <rect x="0.5" y="0.5" width="849" height="239" rx="10" fill="none" stroke="#27272a" stroke-width="1"/>
 </svg>
