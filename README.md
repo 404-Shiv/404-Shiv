@@ -71,7 +71,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=404-Shiv&bg_color=0a0a0c&color=a1a1aa&line=38bdf8&point=f4f4f5&area=true&area_color=38bdf8&hide_border=false&border_color=27272a&title_color=f4f4f5" alt="404-Shiv's Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=404-Shiv&bg_color=0a0a0c&color=a1a1aa&line=38bdf8&point=f4f4f5&area=true&area_color=38bdf8&hide_border=false&border_color=27272a&title_color=f4f4f5" alt="404-Shiv's Activity Graph" width="100%" />
 </p>
 
 </div>
