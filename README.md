@@ -62,8 +62,9 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=404-Shiv&show_icons=true&bg_color=0a0a0c&title_color=f4f4f5&text_color=a1a1aa&icon_color=38bdf8&border_color=27272a" alt="404-Shiv's GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=404-Shiv&layout=compact&bg_color=0a0a0c&title_color=f4f4f5&text_color=a1a1aa&border_color=27272a" alt="404-Shiv's Top Languages" height="175" />
+  <!-- Generated automatically by .github/workflows/profile-stats.yml -->
+  <img src="./profile/stats.svg" alt="404-Shiv's GitHub Stats" height="175" />
+  <img src="./profile/top-langs.svg" alt="404-Shiv's Top Languages" height="175" />
 </p>
 
 <p align="center">
